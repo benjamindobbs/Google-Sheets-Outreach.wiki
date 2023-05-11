@@ -17,7 +17,7 @@ For each grade level click the number for the grade ie. 9. Then click the add bu
 Then hit the 'X' to close out of the advanced section
 ![Step3](https://github.com/benjamindobbs/Google-Sheets-Outreach/assets/54630929/ddf3522b-67ff-48ab-9e1b-b79320ae3b44)
 
-2c. Generating the Report
+## Step 2-Generating the Report
 Now we will go to the PSCB Custom Reports
 ![Step4](https://github.com/benjamindobbs/Google-Sheets-Outreach/assets/54630929/067352ab-73b8-45ac-9e93-95e9097f85a9)
 
@@ -38,7 +38,7 @@ You can leave the Status Code and Department values as the default. Then hit 'Su
 Once the button appears, press 'Export CSV'
 ![Step9](https://github.com/benjamindobbs/Google-Sheets-Outreach/assets/54630929/5733f2c5-af2c-4e1c-9898-d918aa6e9ed0)
 
-2d. Add the new data from the report to the document
+2c. Add the new data from the report to the document
 Once the file downloads, open the csv with Excel, Google Sheets, or any other CSV capable software.
 
 When the file opens select everything with ctrl + a on windows, or cmd + a on mac. Then copy the selection. 
@@ -55,7 +55,7 @@ This should be all you need to do for updating the gradebook in the spreadsheet.
 
 ***
 
-### Step 2- Running the Report
+### Step 3- Importing the Report
 
 1. Navigate to the 'Execution Parameters' tab
 2. Select the Advisory for the report your want to run from the Dropdown in Cell A2
@@ -71,7 +71,7 @@ You can change the advisor and run the script again as many times as you'd like.
 
 ***
 
-### Step 3- Finding the Reports
+### Step 4- Finding the Reports
 The reports should go to whatever folder you set the ID to in cell C1. If you didn't set that ID the files would default end up [here](https://drive.google.com/drive/u/2/folders/1Lf6yZMXAlVrFiijELX8gyRX3HKRUDn8R). Please don't flood this folder... 
 
 The reports are generated with the Advisors' last name and the students' last name. You can combine the pdfs together in Adobe Acrobat if you want. 
