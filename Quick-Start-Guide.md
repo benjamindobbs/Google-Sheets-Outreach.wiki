@@ -1,6 +1,6 @@
 # This Section is Intended for Faculty at Classical Magnet School
-### Anyone can read this section but it likely won't be very useful unless your Powerschool Reports are set up exactly like ours.
-### Find the document [here](https://docs.google.com/spreadsheets/d/1piTY0lNu0Yy2_CJQ-6e15e68tcEsZo4KJoe0YEP9Vpo/edit?usp=sharing). Either make a copy for yourself or if you want you can request edit permissions and I will give them if I think you won't break everything.
+**Anyone can read this section but it likely won't be very useful unless your Powerschool Reports are set up exactly like ours.**
+**Find the document [here](https://docs.google.com/spreadsheets/d/1piTY0lNu0Yy2_CJQ-6e15e68tcEsZo4KJoe0YEP9Vpo/edit?usp=sharing). Either make a copy for yourself or if you want you can request edit permissions and I will give them if I think you won't break everything.**
 ***
 ## Bare Bones: How do I make this work?
 This document is intended to be an easy process, hopefully it actually is.
