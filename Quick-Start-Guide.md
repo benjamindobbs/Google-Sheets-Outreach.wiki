@@ -61,8 +61,10 @@ This should be all you need to do for updating the gradebook in the spreadsheet.
 2. Select the Advisory for the report your want to run from the Dropdown in Cell A2
 3. Set the Folder ID for where you want the Reports to be put.
 3a. Create a drive folder as the destination for the report
+
 3b. Get the ID of that folder by copying everything after 'folders/' in the address bar when you have your folder open
 ![Step11](https://github.com/benjamindobbs/Google-Sheets-Outreach/assets/54630929/18d70cd8-685c-433c-b176-28abafc9a9af)
+
 3c. Paste the ID you copied into cell C1
 4. Press the Macro Button that says 'Yeah Um Run That'
 4b. If this is your first time running the script you will need to authorize the application. 
