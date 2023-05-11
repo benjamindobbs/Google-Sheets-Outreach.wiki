@@ -60,6 +60,7 @@ This should be all you need to do for updating the gradebook in the spreadsheet.
 1. Navigate to the 'Execution Parameters' tab
 2. Select the Advisory for the report your want to run from the Dropdown in Cell A2
 3. Set the Folder ID for where you want the Reports to be put.
+
 3a. Create a drive folder as the destination for the report
 
 3b. Get the ID of that folder by copying everything after 'folders/' in the address bar when you have your folder open
