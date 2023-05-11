@@ -17,7 +17,7 @@ For each grade level click the number for the grade ie. 9. Then click the add bu
 Then hit the 'X' to close out of the advanced section
 ![Step3](https://github.com/benjamindobbs/Google-Sheets-Outreach/assets/54630929/ddf3522b-67ff-48ab-9e1b-b79320ae3b44)
 
-## Step 2-Generating the Report
+### Step 2-Generating the Report
 Now we will go to the PSCB Custom Reports
 ![Step4](https://github.com/benjamindobbs/Google-Sheets-Outreach/assets/54630929/067352ab-73b8-45ac-9e93-95e9097f85a9)
 
