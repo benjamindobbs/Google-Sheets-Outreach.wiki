@@ -67,8 +67,11 @@ This should be all you need to do for updating the gradebook in the spreadsheet.
 ![Step11](https://github.com/benjamindobbs/Google-Sheets-Outreach/assets/54630929/18d70cd8-685c-433c-b176-28abafc9a9af)
 
 3c. Paste the ID you copied into cell C1
+
 4. Press the Macro Button that says 'Yeah Um Run That'
+
 4b. If this is your first time running the script you will need to authorize the application. 
+
 5. When the script finishes you will get an alert at the top of the page. 
 You can change the advisor and run the script again as many times as you'd like. You only need to change the folder ID if you want the new reports to go somewhere else. 
 
